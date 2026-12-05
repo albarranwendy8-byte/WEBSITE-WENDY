@@ -22,9 +22,24 @@ body{
     height: 480px; /* Cambia este valor para hacerlas más grandes o pequeñas */
     object-fit: contain; /* Muestra la imagen completa sin recortarla */
 }
+.card {
+    height: 100%;
+    min-height: 250px;
+}
 
+.row {
+    display: flex;
+    align-items: stretch;
+}
 
+.row > div {
+    display: flex;
+}
 
+.row .card {
+    width: 100%;
+    height: 100%;
+}
     
 /* NAVBAR */
 .navbar{
@@ -537,8 +552,9 @@ TikTok
             <div class="card shadow">
                 <div class="card-body text-center">
 
-                    <h3 class="text-success">
-                       
+<h3 class="text-success">
+    <i class="bi bi-geo-alt-fill"></i> Ubicación
+</h3>                       
       <p> Ubicación <p> 
 
                     </h3>
