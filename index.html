@@ -46,17 +46,7 @@ body{
     background-color: #087FAD !important;
     box-shadow:0 3px 10px rgba(0,0,0,.3);
 }
-/* Barra del título */
-.titulo-verde {
-    background: linear-gradient(90deg, #8e44ad, #c06cbd);
-    color: white;
-}
 
-/* Barra inferior (footer) */
-.footer-verde {
-    background: linear-gradient(90deg, #6c3483, #af7ac5);
-    color: white;
-}
     
 /* MARQUESINA */
 .marquesina{
@@ -120,8 +110,12 @@ font-size:18px;
 
 /* FOOTER */
 footer{
-background:#146c43;
-color:white;
+    background: linear-gradient(90deg, #6c3483, #af7ac5) !important;
+    color:white;
+}
+  .titulo-personalizado {
+    background: linear-gradient(90deg, #8e44ad, #c06cbd) !important;
+    color: white !important;
 }
 </style>
 </head>
@@ -484,9 +478,9 @@ Desfile Navideño            </h3>
 <!-- ACCESOS RAPIDOS -->
 <div class="container mt-5">
 <div class="card shadow border-0">
-<div class="card-header bg-success text-white text-center">
+<div class="card-header titulo-personalizado text-white text-center">
 <h3>
-<i class="bi bi-link-45deg"></i>
+<i class="fa-montain-sun"></i>
 Conoce lo mejor de Valle de Bravo
 </h3>
 </div>
@@ -599,7 +593,7 @@ El territorio municipal de Valle de Bravo se localiza al poniente del Estado de 
 
 </script>
 <!-- FOOTER ..................................................-->
-<footer class="mt-5">
+<footer class="mt-5 footer-personalizado">
 <div class="container text-center py-4">
 <h5>
 CECyMAGIC Valle de Bravo
