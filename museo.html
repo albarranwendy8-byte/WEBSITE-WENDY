@@ -22,6 +22,32 @@
      P{
         color:#141313;
         text-align: justify;
+     }
+        /* Contenedor de las tarjetas */
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    align-items: center;
+}
+
+/* Diseño de cada tarjeta */
+.tarjeta {
+    width: 100% ;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* Imágenes y videos */
+.tarjeta img,
+.tarjeta video,
+.tarjeta iframe {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    border-radius: 10px;
           .card video {
   display: block;
   margin: 0 auto;
